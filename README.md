@@ -37,6 +37,7 @@ New products listed every day or week, with upvotes and comments.
 | [OpenHunts](https://openhunts.com) | Indie products launched every Monday and ranked by community votes | ✅ | ✅ long queue | ? |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | Weekly launches by builders, upvoted and reviewed by the Peerlist community | ✅ | ✅ verified profile | ? |
 | [PeerPush](https://peerpush.com) | Products upvoted by builders, tagged by use case and audience, with daily to monthly awards | ✅ | ✅ queue | ? |
+| [RadarMakers](https://radarmakers.com) | Free launch directory where makers submit products and get a public listing page with ratings and comments | ✅ | ✅ free, reviewed by hand | ? |
 | [Product Hunt](https://www.producthunt.com) | New tech products launched daily, ranked by community upvotes, with maker comments | ✅ | ✅ | ? |
 | [Reddit r/SideProject](https://www.reddit.com/r/SideProject/) | Makers post side projects for feedback; members upvote and comment | ✅ | ✅ | ? |
 | [TinyLaunch](https://www.tinylaunch.com) | Weekly launch rounds; the top three by upvotes earn badges and backlinks | ✅ | ✅ queue | ? |
